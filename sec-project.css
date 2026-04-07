@@ -1,0 +1,93 @@
+body{
+    background-color: hsl(217, 54%, 11%);
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    font-family: "Poppins", sans-serif;
+}
+.container{
+    margin-top: 100px;
+    display: flex;
+    flex-direction:column;
+    max-width: 200px;
+    background-color:hsl(216, 50%, 16%);
+    justify-content: center;
+    border-radius: 20px;
+    padding-left: 30px;
+    padding-right: 20px;
+    padding-bottom: 20px;
+    gap: 10px;
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+}
+.image-avatar{
+    margin-top: 10px;
+    border-radius: 20px;
+    width: 190px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.discription{
+    font-size: 13px;
+    color: white;
+}
+.status{
+    font-size: 10px;
+    color: gray;
+}
+.time{
+    margin-right: 7px;
+    display: flex;
+    flex-direction: row;
+    font-size: 10px;
+    gap: 60px;
+    align-items: start;
+    justify-content: center;
+}
+.ethereum-numb{
+    color: aqua;
+}
+.ethereum-icon{
+    height: 15px;
+    
+}
+.ertereum-text{
+    display: flex;
+    justify-content: center;
+    gap: 3px
+    ;
+    align-items: center;
+}
+.clock{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.clock-icon{
+    height: 15px;
+    
+}
+.time-left{
+    color: gray;
+}
+.line{
+    background-color: gray;
+    width: 180px;
+    height: 1px;
+}
+.creator{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 6px;
+}
+.creator-icon{
+    height: 20px;
+}
+.creator-name{
+    font-size: 10px;
+    color: gray;
+}
+.name{
+    color: white;
+}
